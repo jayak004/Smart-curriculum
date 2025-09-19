@@ -13,7 +13,7 @@ const Front = () => {
   useEffect(() => {
     const fetchStudents = async () => {
       try {
-        const response = await axios.get("http://localhost:5001/api/students");
+        const response = await axios.get("https://smart-curriculum-3.onrender.com");
         setStudents(response.data);
       } catch (err) {
         console.error("Error fetching students:", err);
