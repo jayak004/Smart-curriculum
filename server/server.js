@@ -1,10 +1,20 @@
-const express = require('express');
-const mongoose = require('mongoose');
-const cors = require('cors');
-const bodyParser = require('body-parser');
+// const express = require('express');
+import express from "express";
+// const mongoose = require('mongoose');
+import mongoose from "mongoose";
+
+// const cors = require('cors');
+import cors from "cors";
+// const bodyParser = require('body-parser');
+
+import bodyParser from "body-parser";
+
+import dotenv from "dotenv";
+
+dotenv.config(); // .env load karega
 
 
-const mongoURI = 'mongodb+srv://facereco:facereco@faceenroll.rqereoh.mongodb.net/?retryWrites=true&w=majority&appName=FaceEnroll';
+const mongoURI = process.env.MONGOURI 
 
 const app = express();
 const PORT = 5001;
